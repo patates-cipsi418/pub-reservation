@@ -85,7 +85,6 @@ button {
   padding: 9px 20px;
   font-weight: 500;
   cursor: pointer;
-  transition: opacity 0.15s, transform 0.1s;
   white-space: nowrap;
 }
 
