@@ -38,10 +38,6 @@ async function handleLoad(): Promise<void> {
   await load(urlInput.value.trim())
 }
 
-function onKeydown(e: KeyboardEvent): void {
-  if (e.key === 'Enter') void handleLoad()
-}
-
 function print(): void {
   window.print()
 }

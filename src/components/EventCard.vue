@@ -5,19 +5,11 @@ const props = defineProps<{
   event: CalendarEvent
 }>()
 
-const MONTHS: readonly string[] = ['jan', 'fév', 'mar', 'avr', 'mai', 'jun', 'jul', 'aoû', 'sep', 'oct', 'nov', 'déc']
-const DAYS: readonly string[]   = ['dim', 'lun', 'mar', 'mer', 'jeu', 'ven', 'sam']
-
 function formatTime(d: Date): string {
   return d.toLocaleTimeString('fr-CA', { hour: '2-digit', minute: '2-digit' })
 }
 
 const ev = props.event
-const d  = ev.start?.date
-
-const dayNum  = d ? String(d.getDate()).padStart(2, '0') : '--'
-const month   = d ? MONTHS[d.getMonth()] : ''
-const weekday = d ? DAYS[d.getDay()] : ''
 
 let timeStr = ''
 if (ev.start && !ev.start.allDay) {
